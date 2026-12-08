@@ -156,13 +156,6 @@ DEFAULT_LANGUAGE=en
 | Odia | `or` |
 | Assamese | `as` |
 
-## Testing
-
-```bash
-pytest
-pytest --cov=chatbot
-pytest tests/test_core.py
-```
 
 ## License
 
